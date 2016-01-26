@@ -2,6 +2,15 @@ Welcome to the game wiki!
 
 I should try to document stuff about the game.  So... here it goes!
 
+[General](General_idea) idea of the game
+
+[Future](Future) ideas I'd like to implement
+
+[TODO](TODO)
+
+[Completed](Completed)
+
+Structure of the game:
 * [Model](Model) - This is where I have the back-end structures of the game.
   * [World](World) - Contains tiles/regions/entities
   * [Tile](Tile) - Tile structure (what ever can go into the tile)
