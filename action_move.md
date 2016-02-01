@@ -26,3 +26,7 @@ NOTE: it might be spammy if we display every time someone bumps into something
 * actually moving the entity
   * removing an entity from a tile
   * adding an entity to a tile
+* displaying the msgs
+  * figuring out who's nearby to see the action
+  * checking if they saw the action
+  * sending the msg
