@@ -16,4 +16,5 @@ Structure of the game:
   * [Tile](Tile) - Tile structure (what ever can go into the tile)
   * [Entity](Tile) - I have a feeling this is going to be big...
 * [Control](Control) - The brains of the operation
+  * [Actions](Actions) - stuff different entities can do
 * [View](View) - Displaying stuff and things.
