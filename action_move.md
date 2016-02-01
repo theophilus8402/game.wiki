@@ -1,6 +1,7 @@
-    Example: n, ne, e, se, s, sw, w, nw
+### Example: 
+    n, ne, e, se, s, sw, w, nw
 
-What you see:
+### What you see:
 
     You moved to the north.
     You can't do that!  You're dead!
@@ -9,13 +10,14 @@ What you see:
     As you move to the north, you bump into a wall.  Doh!
     You slowly force your way through the bushes to move to the north.
 
-What other people see (they will see successful moves and ones where the entity bumps into something):
+### What other people see:
+(they will see successful moves and ones where the entity bumps into something)
 
     Bob moves to the north.
     As Bob moves to the north, he belatedly discovers the existence of a wall blocking his passage...
 NOTE: it might be spammy if we display every time someone bumps into something
 
-Functions Needed:
+### Functions Needed:
 * check the entities health status (dead, paralyzed...)
 * check the existence of a tile
 * get the tile
