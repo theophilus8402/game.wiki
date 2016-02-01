@@ -14,7 +14,8 @@
 (they will see successful moves and ones where the entity bumps into something)
 
     Bob moves to the north.
-    As Bob moves to the north, he belatedly discovers the existence of a wall blocking his passage...
+    As Bob moves to the north, he belatedly discovers the existence
+      of a wall blocking his passage...
 NOTE: it might be spammy if we display every time someone bumps into something
 
 #### Functions Needed:
