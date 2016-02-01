@@ -23,3 +23,6 @@ NOTE: it might be spammy if we display every time someone bumps into something
 * check the existence of a tile
 * get the tile
 * look for entities or other things that might block/impair movement
+* actually moving the entity
+** removing an entity from a tile
+** adding an entity to a tile
