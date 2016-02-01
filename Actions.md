@@ -1,0 +1,5 @@
+* [move](action_move)
+* [hit](action_hit)
+* [look](action_look)
+* [sneak](action_sneak)
+* [cast spells](action_cast)
