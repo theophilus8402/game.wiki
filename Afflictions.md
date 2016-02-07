@@ -15,10 +15,44 @@ Here are some afflictions and what they affect:
 
 We're gonna try using Enum.
 
+    @enum.unique
     Class Body(Enum):
+      none = 0
       mouth = 1
       voice = 2
       head = 3
-      right arm = 4
+      right_arm = 4
       ...
 
+    @enum.unique
+    Class Afflictions(Enum):
+      paralysis = 1
+      broken_left_leg = 2
+      silenced = 3
+      webbed = 4
+      ...
+
+    afflictions_map = {
+      Afflictions.paralysis = [Body.right_arm, Body.left_arm, Body.right_leg, Body.left_leg],
+      Afflictions.broken_left_leg = [Body.left_leg],
+      Afflictions.silenced = [Body.voice]
+      Afflictions.webbed = [Body.right_leg, Body.left_leg],
+    }
+
+    Bob.afflictions = [Afflictions.broken_left_leg]
+
+    def check_health(entity, body_part):
+      status = None
+      for affliction in entity.afflictions:
+        if body_part in afflictions_map[affliction]:
+          status = affliction
+          break
+      return status
+
+    def action_cast_spell(caster, target):
+      requirements = [Body.voice, Body.left_arm, Body.right_arm]
+      for requirement in requirements:
+        affliction = check_health(caster, requirement)   # affliction will be an affliction or None
+        if affliction:
+          display_affliction(caster, affliction)
+          break  # things be bad! can't cast spell!
