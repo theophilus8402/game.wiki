@@ -11,7 +11,7 @@ Here are some afflictions and what they affect:
   * **paralysis** - right arm, left arm, right leg, left leg
   * **broken left leg** - left leg
   * **silenced** - voice
-  * **webbed** - right leg, left leg
+  * **webbed** - right arm, left arm, right leg, left leg
 
 We're gonna try using Enum.
 
