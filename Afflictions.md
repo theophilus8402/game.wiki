@@ -49,6 +49,8 @@ We're gonna try using Enum.
           break
       return status
 
+**NOTE: We're going to change entity.afflictions to entity.status_effects.  This way we can keep track of both good and bad effects in the same place.**
+
     def action_cast_spell(caster, target):
       requirements = [Body.voice, Body.left_arm, Body.right_arm]
       for requirement in requirements:
