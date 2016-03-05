@@ -33,17 +33,23 @@ We're gonna try using Enum.
       ...
 
     afflictions_map = {
-      Afflictions.paralysis = [Body.right_arm, Body.left_arm, Body.right_leg,
-        Body.left_leg],
-      Afflictions.broken_left_leg = [Body.left_leg],
-      Afflictions.silenced = [Body.voice]
-      Afflictions.webbed = [Body.right_leg, Body.left_leg],
+      Afflictions.paralysis : {Body.right_arm, Body.left_arm, Body.right_leg,
+        Body.left_leg, Body.head, Body.torso},
+      Afflictions.broken_left_leg : {Body.left_leg},
+      Afflictions.silenced : {Body.voice},
+      Afflictions.webbed : {Body.right_leg, Body.left_leg},
+      Afflictions.dead : {Body.mouth, Body.voice, Body.head, Body.right_arm,
+        Body.left_arm, Body.right_leg, Body.left_leg, Body.torso},
+      Afflictions.stupid : {Body.head},
+      Afflictions.lost_balance : {Body.right_arm, Body.left_arm, Body.right_leg,
+        Body.left_leg},
     }
 
-    def check_health(entity, body_part):
+    def check_health(entity, {body_part, body_part2}):
       status = None
-      for affliction in entity.afflictions:
-        if body_part in afflictions_map[affliction]:
+      for affliction in entity.status_effects:
+        affected_parts = afflictions_map.get(affliction)
+        if affected_parts and affected_parts.intersection(body_parts):
           status = affliction
           break
       return status
@@ -51,9 +57,7 @@ We're gonna try using Enum.
 **NOTE: We're going to change entity.afflictions to entity.status_effects.  This way we can keep track of both good and bad effects in the same place.**
 
     def action_cast_spell(caster, target):
-      requirements = [Body.voice, Body.left_arm, Body.right_arm]
-      for requirement in requirements:
-        affliction = check_health(caster, requirement)   # affliction will be an aff or Body.none
-        if affliction:
-          display_affliction(caster, affliction)
-          break  # things be bad! can't cast spell!
+      requirements = {Body.voice, Body.left_arm, Body.right_arm}
+      status = check_health(caster, requirements)
+      if status:
+        display_affliction(caster, status)
