@@ -33,13 +33,12 @@ We're gonna try using Enum.
       ...
 
     afflictions_map = {
-      Afflictions.paralysis = [Body.right_arm, Body.left_arm, Body.right_leg, Body.left_leg],
+      Afflictions.paralysis = [Body.right_arm, Body.left_arm, Body.right_leg,
+        Body.left_leg],
       Afflictions.broken_left_leg = [Body.left_leg],
       Afflictions.silenced = [Body.voice]
       Afflictions.webbed = [Body.right_leg, Body.left_leg],
     }
-
-    Bob.afflictions = [Afflictions.broken_left_leg]
 
     def check_health(entity, body_part):
       status = None
@@ -54,7 +53,7 @@ We're gonna try using Enum.
     def action_cast_spell(caster, target):
       requirements = [Body.voice, Body.left_arm, Body.right_arm]
       for requirement in requirements:
-        affliction = check_health(caster, requirement)   # affliction will be an affliction or None
+        affliction = check_health(caster, requirement)   # affliction will be an aff or Body.none
         if affliction:
           display_affliction(caster, affliction)
           break  # things be bad! can't cast spell!
