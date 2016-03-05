@@ -16,7 +16,7 @@ Structure of the game:
   * [Tile](Tile) - Tile structure (what ever can go into the tile)
   * [Entity](Tile) - I have a feeling this is going to be big...
     * [Nearby](Nearby) - Who's nearby (determining things like who sees a msg or if they are in range to hit
-    * [Afflictions](Afflictions)
+    * [Status Msgs](Afflictions)
 * [Control](Control) - The brains of the operation
   * [Actions](Actions) - stuff different entities can do
 * [View](View) - Displaying stuff and things.
