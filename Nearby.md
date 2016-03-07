@@ -10,4 +10,4 @@ Tim tries to **cast lightning at bob**.  I will first need to determine if Tim i
       distance_squared = (x2 - x1)**2 + (y2 - y1)**2
       return sqrt(distance_squared)
 
-Determining who's nearby is a lil more work.  I've written out a few different ways to do it, but I'm really tired right now. 
+Determining who's nearby is a lil more work.
