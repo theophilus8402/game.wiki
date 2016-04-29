@@ -6,6 +6,8 @@ I should try to document stuff about the game.  So... here it goes!
 
 [Future](Future) ideas I'd like to implement
 
+[Artificial Intelligence](Artificatial_intelligence)
+
 [TODO](TODO)
 
 [Completed](Completed)
