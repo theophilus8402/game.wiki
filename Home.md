@@ -6,7 +6,7 @@ I should try to document stuff about the game.  So... here it goes!
 
 [Future](Future) ideas I'd like to implement
 
-[Artificial Intelligence](Artificatial_intelligence)
+[Artificial Intelligence](Artificial_intelligence)
 
 [TODO](TODO)
 
