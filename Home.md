@@ -22,3 +22,4 @@ Structure of the game:
 * [Control](Control) - The brains of the operation
   * [Actions](Actions) - stuff different entities can do
 * [View](View) - Displaying stuff and things.
+  * [Sending Msgs](Sending Msgs)
