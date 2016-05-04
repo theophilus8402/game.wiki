@@ -13,6 +13,7 @@ So, here's what I'm thinking.  I want the control module to call a function (or 
 Example:
 Bob sends the command: **"say to Tim What do you want to do today?"**
 The control function can send to the view function a dictionary with the following:
+`
 {
   msg: "{actor} said to {dst_ent}, 'What do you want to do today?'",
   actor: bob_entity,
@@ -25,3 +26,4 @@ The control function can send to the view function a dictionary with the followi
   msg_type: MsgType.auditory,
   language: Language.common,
 }
+`
