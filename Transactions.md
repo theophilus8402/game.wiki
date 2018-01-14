@@ -4,7 +4,7 @@ I was watching an Uncle Bob video, and I think he suggested using transactions. 
 I'll try to document some example transactions here.
 
 ### Movement
-'''
+```
 Action: bob moves to the north
 Info: (bob,             bob, move,   delta_location,              "n")
       (entity affected, src, reason, function that makes changes, delta)
@@ -19,10 +19,10 @@ Action: bob teleports to a new spot
 * I don't think I'll stick state information in the transaction itself.
 * It's a lil weird, but I can calculate where bob was by working front to back.
 Info: (bob, bob, teleport, set_location, (46, 83))
-'''
+```
 
 ### Change in HP
-'''
+```
 Action: tim heals bob
 Info: (bob,             tim, cure_light_wounds, add_hp,                      5)
       (entity affected, src, reason,            function that makes changes, delta)
@@ -36,10 +36,10 @@ Action: tim resurrects bob from the dead
 ~~* without the starting health, I wouldn't be able to calculate bob's hp by going backwards~~
 * See note above
 Info: (bob, tim, resurrection, set_hp, 1)
-'''
+```
 
 ### New Feat
-'''
+```
 Action: bob levels up and chooses a new feat
 Info: (bob,             bob, level_up, add_feat,                    power_attack)
       (entity affected, src, reason,   function that makes changes, delta)
@@ -47,10 +47,10 @@ Info: (bob,             bob, level_up, add_feat,                    power_attack
 Action: bob levels up and chooses to remove a feat and choose another one
 Info: (bob,             Bob, level_up_feat_switch, remove_feat, tap_dancing)
 Info: (bob,             Bob, level_up_feat_switch, add_feat,    cleave)
-'''
+```
 
 ### Bonus Changes
-'''
+```
 Action: tim casts bless on bob and get's +1 att and +1 ac
 Info: (bob,             tim, bless,  add_spell_effect,         spell_effect_blessing) *more to let peeps know
 Info: (bob,             tim, bless,  add_bonus,                att_bonus21)
@@ -64,9 +64,10 @@ Action: the time on the blessing expired and wears off bob
 Info: (bob,             world, expired_time, remove_spell_effect, spell_effect_blessing)
 Info: (bob,             world, expired_time, remove_bonus, att_bonus21)
 Info: (bob,             world, expired_time, remove_bonus, ac_bonus22)
-'''
+```
 
 ### Status Changes
+```
 Action: tim casts chromatic orb at bob, and bob get's blinded
 Info: (bob, tim, cast_chromatic_orb, add_spell_effect, spell_effect_chromatic_orb)
 Info: (bob, tim, cast_chromatic_orb, add_condition, condition_blind)
@@ -80,4 +81,4 @@ Info: (bob,             tim, hit,    add_hp,                   -8)
       (entity affected, src, reason, function to make changes, delta)
 Info: (bob, tim, hit, gain_condition, condition_dead)
 Info: (tim, world, killed_someone, gain_xp, 20 xp)
-
+```
