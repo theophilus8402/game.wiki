@@ -4,6 +4,8 @@ I should try to document stuff about the game.  So... here it goes!
 
 [General](General_idea) idea of the game
 
+[Transactions](Transactions)
+
 [Future](Future) ideas I'd like to implement
 
 [Artificial Intelligence](Artificial Intelligence)
