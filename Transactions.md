@@ -3,6 +3,37 @@ I was watching an Uncle Bob video, and I think he suggested using transactions. 
 ## Example Transactions
 I'll try to document some example transactions here.
 
+### Creating/Removing an Entity
+```
+Action: the game creates gobby34 a goblin
+Info: 
+{
+  "entity": world,
+  "reason": "creating_new_entity",
+  "action": create_living_entity,
+  "input": {
+    "name": "gobby",
+    "uuid": "gobby34",
+  }
+}
+{
+  "entity": gobby34,  <- name must be exact match
+  "reason": "creating_new_entity",
+  "action": set_race,
+  "input": {
+    "race": "goblin",
+  }
+}
+{
+  "entity": gobby34,
+  "reason": "creating_new_entity"
+  "action": add_class,
+  "input": {
+    "class": "skirmisher",
+  }
+}
+```
+
 ### Movement
 ```
 Action: bob moves to the north
